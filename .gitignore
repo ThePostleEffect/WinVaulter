@@ -1,0 +1,7 @@
+bin/
+obj/
+*.user
+*.Cache
+*.VisualState.xml
+*.ide
+.vs/
